@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "Expogame 2026",
+    "descripcion": "La feria de videojuegos, streaming y cultura pop más grande de Chile vuelve a Santiago en su decimonovena edición, bajo el concepto \"Más allá del juego\". Contará con zonas gamificadas donde los asistentes podrán acumular Cristales Expogame y canjear premios a través del Pasaporte Expogame, además del torneo competitivo Expogame Champions. Como invitados estelares se presentarán el streamer mexicano El Mariana y el artista español Keyblade, con shows en vivo cargados de música y referencias gamer.",
+    "fechaInicio": "2026-10-02",
+    "fechaFin": "2026-10-04",
+    "fechaTexto": "2, 3 y 4 de octubre de 2026",
+    "lugar": "Centro Cultural Estación Mapocho, Santiago",
+    "urlUbicacion": "https://maps.app.goo.gl/93XRZJe1QZynQJ8P9",
+    "imagen": "expogame.jpeg"
+  },
+  {
+    "nombre": "VALORANT Masters Santiago 2026",
+    "descripcion": "El primer Masters internacional de la Valorant Champions Tour disputado en Sudamérica se realizó en el Espacio Riesco, reuniendo a doce equipos provenientes de las principales ligas del circuito (Americas, EMEA, Pacific y China) con una bolsa de premios de un millón de dólares. El equipo RedForce se coronó campeón tras vencer a Paper Rex en la gran final, consolidando a Santiago como un nuevo epicentro de los esports a nivel mundial.",
+    "fechaInicio": "2026-02-28",
+    "fechaFin": "2026-03-15",
+    "fechaTexto": "28 de febrero al 15 de marzo de 2026",
+    "lugar": "Espacio Riesco, Santiago",
+    "urlUbicacion": "https://maps.app.goo.gl/rxfEqv7V98QT8HRZA",
+    "imagen": "valorant.jpeg"
+  },
+  {
+    "nombre": "Comic Con Chile 2026",
+    "descripcion": "En su decimoquinta edición, la convención de cultura pop más importante del país reunió en Espacio Riesco a miles de fanáticos del gaming, el anime, el cómic y el cosplay. El evento incluyó concurso de cosplay, activaciones interactivas y la visita de invitados internacionales, entre ellos el actor Carlos Villagrán (\"Quico\").",
+    "fechaInicio": "2026-07-03",
+    "fechaFin": "2026-07-05",
+    "fechaTexto": "3, 4 y 5 de julio de 2026",
+    "lugar": "Espacio Riesco, Huechuraba",
+    "urlUbicacion": "https://maps.app.goo.gl/rxfEqv7V98QT8HRZA",
+    "imagen": "Comic-Con.jpg"
+  }
+]

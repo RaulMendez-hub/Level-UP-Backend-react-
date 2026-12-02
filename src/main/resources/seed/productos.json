@@ -1,0 +1,205 @@
+[
+  {
+    "categoria": "consolas",
+    "nombre": "Playstation 5",
+    "descripcion": "Experimenta el futuro de los videojuegos con la PS5. Disfruta de tiempos de carga ultrarrápidos gracias a su SSD de alta velocidad con 1 TB de capacidad, y sumérgete en una experiencia única con respuesta háptica, gatillos adaptativos y audio 3D que te acercan más que nunca a la acción. Este bundle incluye dos juegos físicos de regalo: Astro Bot + Gran Turismo 7, para que disfrutes de títulos exclusivos y de alta calidad de inmediato. La tecnología ultrarrápida asegura una experiencia de juego fluida, manteniendo el ritmo con cada acción, mientras que los detalles gráficos impresionantes y el audio de 360 grados te colocan en el centro del juego. Además, la PS5 es totalmente compatible con tu biblioteca de juegos de PS4 y te da acceso a juegos on-demand a través de PlayStation Plus, con una vasta selección que se actualiza cada mes. Aclaración: No incluye unidad óptica de disco. Esta puede adquirirse por separado y acoplarse a la consola.",
+    "precio": 799990,
+    "imagen": "ps5.webp"
+  },
+  {
+    "categoria": "consolas",
+    "nombre": "XBOX serie X",
+    "descripcion": "La Xbox Series X se posiciona como una estrategia formidable y el pináculo del entretenimiento en casa. Diseñada para los jugadores más exigentes que buscan la mejor calidad de juego, ofrece una combinación imponente de velocidad, rendimiento inigualable y tecnología de vanguardia para dominar la próxima generación de consolas. Equipada con un procesador personalizado de 7 nm que aprovecha las eficientes microarquitecturas Zen 2 y RDNA 2 de AMD, proporciona una experiencia excepcionalmente fluida. Su asombroso diseño garantiza una respuesta ágil en los juegos más exigentes, estableciendo un nuevo estándar indiscutible en términos de potencia, gráficos y velocidad de carga.",
+    "precio": 679990,
+    "imagen": "xbox.webp"
+  },
+  {
+    "categoria": "consolas",
+    "nombre": "Nintendo Switch 2",
+    "descripcion": "Nintendo Switch 2 es la próxima generación de consolas híbridas de Nintendo, combinando juego portátil y de sobremesa con un rendimiento significativamente mejorado. Ofrece gráficos de alta definición, mayor velocidad de carga y retrocompatibilidad con títulos de Switch original. Con un diseño renovado y soporte para juegos exclusivos, promete revolucionar la experiencia gamer. ¡Prepárate para jugar como nunca antes!",
+    "precio": 549900,
+    "imagen": "switch.webp"
+  },
+  {
+    "categoria": "consolas",
+    "nombre": "Valve Steam Deck Oled",
+    "descripcion": "El salto a la tecnología OLED lo cambia absolutamente todo. La Valve Steam Deck OLED no es solo una simple actualización de pantalla; es una reinvención magistral del dispositivo portátil para PC más aclamado del mundo. Con una nueva APU de 6nm infinitamente más eficiente, una batería de mayor capacidad y conectividad ultrarrápida, disfrutarás de sesiones de juego mucho más largas, descargas fugaces y un dispositivo notablemente más ligero y fresco en tus manos. Tu biblioteca de Steam nunca se vio tan bien.",
+    "precio": 649990,
+    "imagen": "deck.webp"
+  },
+  {
+    "categoria": "accesorios",
+    "nombre": "Audífonos HyperX Cloud III",
+    "descripcion": "Sumérgete por completo en cada partida con los HyperX Cloud III, diseñados para sesiones de juego prolongadas gracias a su espuma de memoria premium y diadema de acero reforzado. Su driver de 53mm entrega graves profundos y agudos nítidos, mientras que el micrófono desmontable con cancelación de ruido asegura una comunicación clara con tu equipo. Compatible con PS5, Xbox Series X|S, Nintendo Switch y PC mediante conexión de 3.5mm, este headset es la opción ideal para quienes buscan calidad de audio profesional sin sacrificar comodidad. Su diseño ergonómico y materiales resistentes garantizan durabilidad partida tras partida.",
+    "precio": 79990,
+    "imagen": "headset.webp"
+  },
+  {
+    "categoria": "accesorios",
+    "nombre": "Teclado Mecánico Logitech G Pro X",
+    "descripcion": "Lleva tu precisión al siguiente nivel con el Logitech G Pro X, un teclado mecánico compacto de formato TKL pensado para esports. Sus switches intercambiables en caliente te permiten personalizar la sensación de cada tecla sin necesidad de herramientas ni soldaduras. Construido con una placa superior de aluminio resistente y retroiluminación RGB LIGHTSYNC totalmente programable, combina estilo y rendimiento. Su diseño sin números facilita más espacio para el mouse, ideal para configuraciones competitivas de alto nivel.",
+    "precio": 99990,
+    "imagen": "teclado.webp"
+  },
+  {
+    "categoria": "accesorios",
+    "nombre": "Micrófono HyperX QuadCast S",
+    "descripcion": "El HyperX QuadCast S ofrece captura de audio de estudio gracias a sus cuatro patrones polares seleccionables, ideales tanto para streaming en solitario como para podcasts grupales. Su montaje antichoque incorporado reduce las vibraciones y golpes del escritorio, evitando ruidos no deseados en la grabación. Cuenta con iluminación RGB personalizable y un control táctil de silencio en la parte superior, además de un filtro anti-pop integrado que mejora la claridad de la voz sin necesidad de accesorios adicionales.",
+    "precio": 119990,
+    "imagen": "microfono.webp"
+  },
+  {
+    "categoria": "accesorios",
+    "nombre": "Volante Logitech G29 Driving Force",
+    "descripcion": "El Logitech G29 lleva la simulación de carreras a otro nivel con retroalimentación de fuerza realista que responde a cada curva y superficie del circuito. Su construcción combina acero inoxidable y cuero cosido a mano en el volante, entregando una sensación premium en cada vuelta. Incluye pedalera de tres pedales con resortes ajustables y es compatible con PS5, PS4 y PC, permitiéndote alternar entre plataformas sin perder la calidad de conducción que caracteriza a la serie G.",
+    "precio": 249990,
+    "imagen": "volante.jpeg"
+  },
+  {
+    "categoria": "accesorios",
+    "nombre": "Base de Enfriamiento para PS5/Xbox",
+    "descripcion": "Mantén tu consola funcionando a temperaturas óptimas con esta base de enfriamiento equipada con tres ventiladores silenciosos de alta capacidad. Su diseño vertical ahorra espacio en tu mueble mientras mejora la circulación de aire durante sesiones de juego prolongadas. Incluye puertos USB adicionales y compartimentos para almacenar hasta cuatro controles, convirtiéndose en una solución integral tanto para el rendimiento térmico como para el orden de tu setup.",
+    "precio": 34990,
+    "imagen": "base-enfriamiento.webp"
+  },
+  {
+    "categoria": "accesorios",
+    "nombre": "Mouse Logitech G502 X Plus",
+    "descripcion": "El Logitech G502 X Plus incorpora switches ópticos LIGHTFORCE que eliminan por completo el rebote de clics, junto a un sensor HERO 25K capaz de alcanzar hasta 25.600 DPI con una precisión prácticamente perfecta. Su conectividad inalámbrica LIGHTSPEED asegura una respuesta sin latencia perceptible. Cuenta con iluminación RGB LIGHTSYNC personalizable, rueda de desplazamiento híbrida con modo libre y bloqueado, y hasta 13 botones programables, ofreciendo un control total para quienes buscan personalizar cada acción en juego.",
+    "precio": 99990,
+    "imagen": "logitech.webp"
+  },
+  {
+    "categoria": "accesorios",
+    "nombre": "Mouse Razer DeathAdder V3 Pro",
+    "descripcion": "El Razer DeathAdder V3 Pro mantiene la icónica forma ergonómica que lo hizo popular entre millones de jugadores, ahora con un peso de apenas 63 gramos y sensor óptico Focus Pro 30K que ofrece una precisión de nivel profesional en cada movimiento. Su conexión inalámbrica HyperSpeed Wireless de segunda generación elimina la latencia frente al cableado, mientras que su batería de hasta 90 horas y switches ópticos de tercera generación lo convierten en una herramienta confiable para largas jornadas competitivas.",
+    "precio": 149990,
+    "imagen": "razermouse.jpeg"
+  },
+  {
+    "categoria": "accesorios",
+    "nombre": "Mousepad SteelSeries QcK Prism XL",
+    "descripcion": "El QcK Prism XL cubre todo tu escritorio con una superficie de tela optimizada para sensores ópticos de alta precisión, garantizando un deslizamiento constante en cada movimiento. Su base antideslizante de goma mantiene el mousepad firme incluso en los momentos de mayor tensión. Incorpora iluminación RGB perimetral personalizable que se sincroniza con el resto de tu setup, transformando tu espacio de juego en una experiencia visual tan inmersiva como funcional.",
+    "precio": 49990,
+    "imagen": "padsteed.webp"
+  },
+  {
+    "categoria": "accesorios",
+    "nombre": "Mousepad Razer Gigantus V2 XXL",
+    "descripcion": "El Razer Gigantus V2 en su versión XXL ofrece una superficie extendida que cubre teclado y mouse simultáneamente, con una tela microtejida que combina control y velocidad para adaptarse a distintos estilos de juego. Sus costuras cosidas evitan el deshilachado con el uso prolongado. Su base de goma natural antideslizante asegura que el mousepad permanezca en su lugar durante las sesiones más intensas, mientras que su grosor uniforme entrega una superficie de deslizamiento consistente de borde a borde.",
+    "precio": 29990,
+    "imagen": "padrazer.jpeg"
+  },
+  {
+    "categoria": "computadores",
+    "nombre": "Notebook ASUS ROG Strix G16",
+    "descripcion": "El ASUS ROG Strix G16 combina un procesador Intel Core i7 de última generación con una tarjeta gráfica NVIDIA GeForce RTX 4060, entregando el rendimiento necesario para correr los títulos más exigentes en alta resolución y con ray tracing activado. Su pantalla de 16\" con 165Hz de tasa de refresco y su sistema de refrigeración ROG Intelligent Cooling mantienen temperaturas óptimas incluso en sesiones de juego prolongadas, mientras que 16GB de RAM y un SSD de 1TB aseguran cargas rápidas y multitarea sin trabas.",
+    "precio": 1199990,
+    "imagen": "note-asus.jpeg"
+  },
+  {
+    "categoria": "computadores",
+    "nombre": "PC Gamer MSI Aegis R2",
+    "descripcion": "El MSI Aegis R2 llega listo para competir con un procesador Intel Core i5 de 12va generación y una tarjeta gráfica NVIDIA GeForce RTX 4070, ideal para gaming en 1440p con configuraciones gráficas al máximo. Su gabinete con panel lateral de vidrio templado permite lucir la iluminación RGB Mystic Light interna, mientras que 16GB de RAM DDR5 y un SSD NVMe de 1TB garantizan una experiencia fluida tanto en juegos como en tareas de streaming simultáneas.",
+    "precio": 1449990,
+    "imagen": "computador.jpg"
+  },
+  {
+    "categoria": "computadores",
+    "nombre": "Notebook Lenovo Legion 5 Pro",
+    "descripcion": "El Lenovo Legion 5 Pro está equipado con un procesador AMD Ryzen 7 y una GPU NVIDIA GeForce RTX 4060, ofreciendo un equilibrio excelente entre potencia gráfica y eficiencia energética para sesiones de juego largas sin comprometer el rendimiento. Su pantalla QHD de 16\" con 165Hz y calibración de fábrica para color preciso lo hace igual de atractivo para diseño y edición, mientras que su teclado retroiluminado RGB por zonas y bisagras reforzadas soportan el uso intensivo diario.",
+    "precio": 1299990,
+    "imagen": "legion.webp"
+  },
+  {
+    "categoria": "computadores",
+    "nombre": "PC Gamer HYPERX Predator X",
+    "descripcion": "Pensado para quienes buscan máximo rendimiento sin límites, el HYPERX Predator X integra un procesador Intel Core i9 junto a una tarjeta gráfica NVIDIA GeForce RTX 4080, capaz de mover los títulos más exigentes en 4K con trazado de rayos activado. Cuenta con 32GB de RAM DDR5, un SSD NVMe de 2TB y un sistema de refrigeración líquida AIO de 240mm que mantiene el equipo estable incluso en las sesiones de overclocking más demandantes, todo dentro de un gabinete con flujo de aire optimizado.",
+    "precio": 2199990,
+    "imagen": "hyperpc.webp"
+  },
+  {
+    "categoria": "sillas",
+    "nombre": "Silla Gamer Secretlab Titan Evo",
+    "descripcion": "Diseñada en colaboración con especialistas en ergonomía, la Secretlab Titan Evo se adapta a tu cuerpo con un sistema de soporte lumbar integrado y espuma de enfriamiento que mantiene la frescura durante largas sesiones. Su estructura de acero reforzado soporta hasta 130kg sin perder estabilidad. Los reposabrazos 4D magnéticos y la reclinación de hasta 165° te permiten encontrar la posición perfecta tanto para jugar como para tomar un descanso, mientras que su tapizado de cuero sintético premium resiste el desgaste diario.",
+    "precio": 399990,
+    "imagen": "silla.jpg"
+  },
+  {
+    "categoria": "sillas",
+    "nombre": "Silla Gamer Corsair TC200",
+    "descripcion": "La Corsair TC200 combina un tapizado de tela transpirable con un armazón de acero de alta densidad, ideal para quienes pasan largas horas frente al computador y buscan mantenerse frescos incluso en climas cálidos. Su cojín lumbar y cervical desmontables permiten personalizar el soporte según tu postura. Cuenta con reposabrazos 4D ajustables en altura, ancho, profundidad y rotación, además de un mecanismo de reclinación de hasta 160° y base de aluminio reforzada que garantiza estabilidad y durabilidad en el tiempo.",
+    "precio": 249990,
+    "imagen": "sillacorsair.webp"
+  },
+  {
+    "categoria": "sillas",
+    "nombre": "Silla Gamer Razer Iskur",
+    "descripcion": "La Razer Iskur fue diseñada desde cero pensando en la salud postural, incorporando un soporte lumbar curvo integrado que se ajusta a la forma natural de tu columna sin necesidad de cojines adicionales. Su espuma multicapa de alta densidad conserva su firmeza incluso tras años de uso intensivo. Ofrece reposabrazos multidireccionales de espuma acolchada, reclinación ajustable hasta 152° y un revestimiento sintético resistente al desgaste, todo bajo el característico diseño negro con acentos verdes de la marca.",
+    "precio": 329990,
+    "imagen": "razer.jpeg"
+  },
+  {
+    "categoria": "sillas",
+    "nombre": "Silla Gamer Cougar Armor One",
+    "descripcion": "La Cougar Armor One es una opción robusta y accesible, construida con una carcasa de alta resistencia y un tapizado de cuero PU que facilita la limpieza diaria. Su respaldo reclinable hasta 180° la convierte en una alternativa versátil tanto para gaming intenso como para descansar entre partidas. Incluye cojines lumbar y cervical de espuma viscoelástica, reposabrazos 2D ajustables en altura y una base de cinco ruedas de nylon silenciosas, pensada para quienes buscan calidad y comodidad sin un desembolso excesivo.",
+    "precio": 159990,
+    "imagen": "armor.png"
+  },
+  {
+    "categoria": "juegosMesa",
+    "nombre": "Catan",
+    "descripcion": "Catan es el clásico juego de estrategia y comercio donde cada jugador construye asentamientos, ciudades y rutas en la isla de Catán, intercambiando recursos como madera, ladrillo, trigo, lana y mineral para expandir su territorio. Su sistema de tablero modular hace que cada partida sea distinta a la anterior. Pensado para 3 a 4 jugadores (ampliable a 6 con expansión), combina negociación, planificación y un poco de suerte con los dados, convirtiéndolo en una opción ideal tanto para principiantes como para jugadores experimentados en juegos de mesa modernos.",
+    "precio": 34990,
+    "imagen": "catran.jpeg"
+  },
+  {
+    "categoria": "juegosMesa",
+    "nombre": "Carcassonne",
+    "descripcion": "En Carcassonne los jugadores construyen un paisaje medieval colocando fichas de terreno con ciudades, caminos, monasterios y campos, para luego posicionar a sus \"seguidores\" y reclamar puntos según cómo se desarrolle el mapa compartido. Ninguna partida se repite, ya que el tablero se crea sobre la marcha. Con reglas simples de aprender pero con profundidad estratégica en la gestión de seguidores, es perfecto para 2 a 5 jugadores y se ha convertido en uno de los juegos de mesa alemanes más premiados e influyentes de las últimas décadas.",
+    "precio": 29990,
+    "imagen": "carcassonne.webp"
+  },
+  {
+    "categoria": "juegosMesa",
+    "nombre": "Dixit",
+    "descripcion": "Dixit invita a los jugadores a interpretar ilustraciones oníricas y evocadoras a través de una palabra, frase o sonido que las describa, mientras el resto intenta adivinar cuál de las cartas mostradas corresponde a la pista dada. La clave está en encontrar el equilibrio entre ser demasiado obvio o demasiado ambiguo. Con sus hermosas cartas ilustradas y mecánicas simples de narrativa y deducción, es ideal para grupos de 3 a 6 jugadores que buscan una experiencia creativa, divertida y distinta en cada sesión, apta para todas las edades.",
+    "precio": 27990,
+    "imagen": "dixit.jpeg"
+  },
+  {
+    "categoria": "juegosMesa",
+    "nombre": "Exploding Kittens",
+    "descripcion": "Exploding Kittens es un juego de cartas rápido y desopilante donde los jugadores van robando cartas del mazo intentando evitar sacar un \"gato explosivo\" que los elimine de la partida. Cartas especiales permiten esquivar el desastre, saltarse turnos o espiar el mazo antes de robar. Con partidas de corta duración y su característico humor absurdo ilustrado, funciona perfecto para grupos de 2 a 5 jugadores que buscan algo ágil, tenso y muy entretenido para romper el hielo o cerrar una noche de juegos.",
+    "precio": 19990,
+    "imagen": "kittens.jpeg"
+  },
+  {
+    "categoria": "merch",
+    "nombre": "Polera Grand Theft Auto VI",
+    "descripcion": "Polera confeccionada en algodón peinado 100%, con estampado de alta definición inspirado en el arte oficial de Grand Theft Auto VI. Su tela de gramaje medio ofrece comodidad durante todo el día sin perder forma tras múltiples lavados. Disponible en tallas S a XXL con corte unisex, es la prenda ideal para los fanáticos que ya cuentan los días para el lanzamiento del juego más esperado de la industria.",
+    "precio": 15990,
+    "imagen": "poleragta6.webp"
+  },
+  {
+    "categoria": "merch",
+    "nombre": "Polera PlayStation Logo Clásico",
+    "descripcion": "Con el icónico logo de PlayStation estampado al frente, esta polera de algodón suave combina un diseño minimalista con la nostalgia de la marca que marcó a generaciones de jugadores. Su serigrafía de alta durabilidad resiste el uso y lavado frecuente sin agrietarse. Un básico infaltable para cualquier fanático de la marca, perfecta para combinar con jeans o shorts en el día a día o para lucir en juntas gamer y convenciones.",
+    "precio": 13990,
+    "imagen": "poleraplay.jpeg"
+  },
+  {
+    "categoria": "merch",
+    "nombre": "Polerón Cyberpunk 2077",
+    "descripcion": "Este polerón con capucha presenta el logo de Cyberpunk 2077 en un diseño bordado de alta resistencia, sobre una tela polar interior que brinda abrigo y suavidad incluso en los días más fríos. Su cierre frontal y bolsillo canguro suman comodidad y funcionalidad. Fabricado en una mezcla de algodón y poliéster que evita el desgaste prematuro, es la prenda perfecta para los fans de Night City que buscan destacar con un estilo urbano y gamer a la vez.",
+    "precio": 29990,
+    "imagen": "poleroncyber.png"
+  },
+  {
+    "categoria": "merch",
+    "nombre": "Polerón Minecraft Creeper",
+    "descripcion": "Con la icónica cara del Creeper estampada en el pecho, este polerón de tela afelpada por dentro combina comodidad y un diseño reconocible al instante por cualquier fanático de Minecraft. Su capucha ajustable y puños elásticos ayudan a mantener el calor en cualquier estación. Disponible en tallas para adolescentes y adultos, es una opción ideal tanto para el uso diario como para regalar a los seguidores más fieles del universo de bloques más famoso de los videojuegos.",
+    "precio": 27990,
+    "imagen": "poleronmine.jpeg"
+  }
+]
